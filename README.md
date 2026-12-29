@@ -1,37 +1,45 @@
-# HR Practices and Process of Performance Appraisal
+# Stock Market Analysis of Five Companies
 
 ## Project Overview
-This project was completed as part of my BBA degree. It focuses on understanding HR practices and performance appraisal systems followed in IT sector companies in Hyderabad.
+This BBA mini-project analyses the stock performance of five Indian companies over a 60-day period (June–August 2025).
+
+## Companies Analysed
+1. Bharti Airtel
+2. Coal India
+3. HCL Technologies
+4. Sun Pharmaceutical Industries
+5. Indian Hotels Company
 
 ## Objectives
-- To study HR practices in IT companies.
-- To understand performance appraisal methods.
-- To analyse employee satisfaction.
-- To identify areas for improvement in HR practices.
-
-## Research Methodology
-- Research Design: Descriptive Research
-- Data Collection: Google Forms
-- Sample Size: 100 Respondents
-- Sampling Method: Convenience Sampling
-- Analysis Tool: Percentage Analysis
+- To analyse stock price movements.
+- To understand market fluctuations.
+- To compare the performance of five companies.
+- To identify stock trends using charts.
 
 ## Tools Used
 - Microsoft Excel
-- Google Forms
-- Microsoft Word
+- Stock Market Historical Data
+- Line Charts
+- Bar Charts
+
+## Methodology
+- Collection of historical stock data.
+- Data organisation and preparation.
+- Preparation of trendline and bar charts.
+- Comparative analysis of stock performance.
+- Interpretation of results.
 
 ## Key Learnings
-- Human Resource Management
-- Performance Appraisal
-- Data Collection and Analysis
-- Research Methodology
-
-## Academic Details
-- **Degree:** BBA
-- **College:** Siva Sivani Degree College
-- **University:** Osmania University
-- **Project Guide:** Mrs. T. Naga Srivalli
+- Stock market analysis
+- Data interpretation
+- Comparative analysis
+- Chart preparation
+- Financial data analysis
 
 ## Conclusion
-This project provided practical knowledge of HR practices, employee performance evaluation, data analysis and research methodology.
+This project helped me understand stock price movements, market trends and the importance of data visualisation in financial analysis.
+
+## Academic Details
+**Course:** BBA  
+**College:** Siva Sivani Degree College  
+**University:** Osmania University
